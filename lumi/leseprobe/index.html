@@ -15,7 +15,9 @@ html.embedded,html.embedded body{margin:0;min-height:0;height:auto;overflow:hidd
 .embedded #toggle[aria-expanded="true"]{background:transparent;color:#fff0cd;border-color:transparent;text-decoration:underline;text-underline-offset:3px}
 .embedded #notice:empty{display:none}
 @media(max-width:280px){.embedded nav button{padding:.35rem}.embedded #count{font-size:.8rem}}
-</style><link rel="stylesheet" href="../../fonts.css"></head><body><main><div class="space"><div class="book" id="book"><canvas aria-hidden="true"></canvas><button class="control left" aria-label="Linke Seite zurückblättern" hidden></button><button class="control right" aria-label="Hardcover öffnen"></button></div></div>
+</style><link rel="stylesheet" href="../../fonts.css"><link rel="icon" type="image/png" href="/kiddotronic-icon.png">
+<link rel="apple-touch-icon" href="/kiddotronic-icon.png">
+</head><body><main><div class="space"><div class="book" id="book"><canvas aria-hidden="true"></canvas><button class="control left" aria-label="Linke Seite zurückblättern" hidden></button><button class="control right" aria-label="Hardcover öffnen"></button></div></div>
 <div class="actions"><nav hidden><button id="prev">‹ Zurück</button><span id="count" aria-live="polite"></span><button id="next">Weiter ›</button></nav><span id="notice" role="status"></span><button id="toggle" aria-expanded="false">Buch aufklappen</button></div></main>
 <script>
 if(window.frameElement && new URLSearchParams(location.search).has('ansicht')){
